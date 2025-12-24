@@ -1,6 +1,6 @@
-# Shape Image View 
-[![](https://travis-ci.org/siyamed/android-shape-imageview.svg?branch=master&style=flat)](https://travis-ci.org/siyamed/android-shape-imageview/) 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/android-shape-imageview/badge.svg?style=flat)](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/android-shape-imageview)
+# hn_bot
+[![](https://travis-ci.org/siyamed/hn_bot.svg?branch=master&style=flat)](https://travis-ci.org/siyamed/hn_bot/) 
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/hn_bot/badge.svg?style=flat)](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/hn_bot)
 
 Provides a set of custom shaped android imageview components, and a framework to define more shapes. Implements both **shader** and **bitmap mask** based image views. 
 
@@ -44,7 +44,7 @@ performant/smooth scrolling **image view component framework** to define differe
 
 Gradle dependency:
 ```Groovy
-compile 'com.github.siyamed:android-shape-imageview:0.9.+@aar'
+compile 'com.github.siyamed:hn_bot:0.9.+@aar'
 ```
 
 ###Shader Based ImageView's
