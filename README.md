@@ -1,4 +1,4 @@
-# hn_bot
+# surfit
 [![](https://travis-ci.org/siyamed/hn_bot.svg?branch=master&style=flat)](https://travis-ci.org/siyamed/hn_bot/) 
 [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/hn_bot/badge.svg?style=flat)](https://maven-badges.herokuapp.com/maven-central/com.github.siyamed/hn_bot)
 
